@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taiba Shabbir — Professional Website Development Services</title>
+<meta name="description" content="Taiba Shabbir is a freelance web developer building modern, responsive, fast, and user-friendly websites for businesses and individuals. Turning ideas into modern websites.">
+<meta name="keywords" content="web developer, freelance web developer, website design, responsive websites, business websites, portfolio websites">
+<meta name="author" content="Taiba Shabbir">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Taiba Shabbir — Professional Website Development Services">
+<meta property="og:description" content="Turning ideas into modern websites. Clean code, fast delivery, premium design.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-mark">
+    <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+      <circle cx="28" cy="28" r="24" stroke="#E5E7EB" stroke-width="2"/>
+      <circle class="preloader-ring" cx="28" cy="28" r="24" stroke="#7A1F3D" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>TS</span>
+  </div>
+</div>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ SCROLL PROGRESS THREAD ============ -->
+<div class="scroll-thread" id="scrollThread" aria-hidden="true"></div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="Taiba Shabbir — home">
+      <span class="logo-mark">TS</span>
+      <span class="logo-text">
+        <span class="logo-name">Taiba Shabbir</span>
+        <span class="logo-role">Web Developer</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Me</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <svg class="hero-thread" viewBox="0 0 600 800" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path class="thread-path" d="M -20 40 C 150 120, 80 260, 260 320 S 520 420, 420 560 S 180 700, 340 780" stroke="#7A1F3D" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Freelance Web Developer</p>
+      <h1 class="hero-title reveal">
+        Professional Website<br>
+        <span class="hero-title-accent">Development Services</span>
+      </h1>
+      <p class="hero-desc reveal">
+        I design and build modern, responsive, fast, and user-friendly websites for
+        businesses and individuals — from first sketch to a live site your customers
+        can trust. Clean code, considered design, and a process built around your goals.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary">
+          <span>Get a Quote</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact-cards" class="btn btn-ghost">Contact Me</a>
+      </div>
+
+      <dl class="hero-stats reveal">
+        <div><dt>25+</dt><dd>Websites delivered</dd></div>
+        <div><dt>98%</dt><dd>Client satisfaction</dd></div>
+        <div><dt>3+</dt><dd>Years experience</dd></div>
+      </dl>
+    </div>
+
+    <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow reveal">What I Offer</p>
+      <h2 class="section-title reveal">Services built around your goals</h2>
+      <p class="section-desc reveal">Every project starts with your business needs — here's what I can build for you.</p>
+
+      <div class="grid grid-4 services-grid">
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 21h8M12 18v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M7 9h10M7 12.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Landing Pages</h3>
+          <p>Focused, high-converting single pages built to turn visitors into leads or customers.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21V9l9-6 9 6v12" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 21v-7h6v7" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Business Websites</h3>
+          <p>Professional multi-page sites that establish credibility and showcase your services.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M5 20c1.5-4 4.5-6 7-6s5.5 2 7 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Portfolio Websites</h3>
+          <p>Elegant showcases for designers, creators, and professionals to present their best work.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5V6a2 2 0 0 1 2-2h9l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 11h8M8 15h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Educational Websites</h3>
+          <p>Clear, structured platforms for courses, tutors, and institutions to reach students.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16M4 10h16M4 15h10M4 20h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Blog Websites</h3>
+          <p>Content-first designs that make publishing easy and reading a pleasure.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 13.66-5.66M20 12a8 8 0 0 1-13.66 5.66" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M18 3v4h-4M6 21v-4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Website Redesign</h3>
+          <p>Modernizing outdated sites — faster, cleaner, and aligned with your current brand.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="12" height="16" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="17" y="8" width="4" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Interfaces that adapt beautifully across mobile, tablet, and desktop screens.</p>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Speed audits and fixes that shorten load times and improve search rankings.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE ME ============ -->
+  <section class="section section-tint" id="why">
+    <div class="container">
+      <p class="eyebrow reveal">Why Work With Me</p>
+      <h2 class="section-title reveal">Built on craft, not shortcuts</h2>
+      <p class="section-desc reveal">Every project gets the same care, whether it's a single landing page or a full platform.</p>
+
+      <div class="grid grid-4 why-grid">
+        <div class="why-card reveal">
+          <span class="why-num">01</span>
+          <h3>Responsive Design</h3>
+          <p>Looks and works flawlessly on every device and screen size.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">02</span>
+          <h3>Clean Code</h3>
+          <p>Semantic, well-structured code that's easy to maintain and extend.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">03</span>
+          <h3>Fast Delivery</h3>
+          <p>Clear timelines with milestones, so you always know what's next.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">04</span>
+          <h3>SEO Friendly</h3>
+          <p>Built with search visibility in mind from the very first line.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">05</span>
+          <h3>Mobile First</h3>
+          <p>Designed for small screens first, then enhanced for larger ones.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">06</span>
+          <h3>Modern UI/UX</h3>
+          <p>Interfaces that feel current, intuitive, and easy to navigate.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">07</span>
+          <h3>Ongoing Support</h3>
+          <p>Post-launch help for updates, fixes, and small improvements.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">08</span>
+          <h3>Affordable Pricing</h3>
+          <p>Transparent packages that fit different budgets and project sizes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section" id="process">
+    <div class="container">
+      <p class="eyebrow reveal">How It Works</p>
+      <h2 class="section-title reveal">A clear path from idea to launch</h2>
+      <p class="section-desc reveal">Six steps, no guesswork — you'll know exactly where your project stands at every stage.</p>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content">
+            <h3>Requirement Discussion</h3>
+            <p>We talk through your goals, audience, and must-have features to define the project scope.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h3>Planning</h3>
+            <p>I map out site structure, pages, and timeline so the build stays organized from day one.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h3>Design</h3>
+            <p>A visual direction — layout, colors, and typography — tailored to your brand for your review.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">4</div>
+          <div class="timeline-content">
+            <h3>Development</h3>
+            <p>Clean, responsive code brings the approved design to life, section by section.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">5</div>
+          <div class="timeline-content">
+            <h3>Testing</h3>
+            <p>Cross-browser and cross-device checks to catch issues before your visitors do.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-dot">6</div>
+          <div class="timeline-content">
+            <h3>Delivery</h3>
+            <p>Your site goes live, with a walkthrough and documentation so you're fully in control.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="section section-tint" id="portfolio">
+    <div class="container">
+      <p class="eyebrow reveal">Selected Work</p>
+      <h2 class="section-title reveal">A glimpse of recent projects</h2>
+      <p class="section-desc reveal">Replace these placeholders with your own project screenshots and links.</p>
+
+      <div class="grid grid-2 portfolio-grid">
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb thumb-1">
+            <span class="thumb-tag">Business</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Business Website</h3>
+            <p>A corporate site with service pages, team profiles, and a lead-capture contact flow.</p>
+            <a href="#" class="btn btn-outline btn-sm">View Demo</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb thumb-2">
+            <span class="thumb-tag">Education</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Education Website</h3>
+            <p>A course-listing platform with a clean structure built for students and instructors.</p>
+            <a href="#" class="btn btn-outline btn-sm">View Demo</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb thumb-3">
+            <span class="thumb-tag">Portfolio</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Personal Portfolio</h3>
+            <p>A minimal showcase site designed to put one creator's work front and center.</p>
+            <a href="#" class="btn btn-outline btn-sm">View Demo</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal">
+          <div class="portfolio-thumb thumb-4">
+            <span class="thumb-tag">Landing Page</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Landing Page</h3>
+            <p>A single-page product launch site built around one clear call to action.</p>
+            <a href="#" class="btn btn-outline btn-sm">View Demo</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <p class="eyebrow reveal">Client Feedback</p>
+      <h2 class="section-title reveal">What clients say</h2>
+      <p class="section-desc reveal">Placeholder testimonials — swap in real client quotes as you collect them.</p>
+
+      <div class="grid grid-3 testimonial-grid">
+
+        <blockquote class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Taiba understood exactly what our business needed and delivered a site that felt custom-built, not templated. Communication was clear throughout."</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">AR</span>
+            <div>
+              <cite>Ahmed R.</cite>
+              <span class="role">Business Owner</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"The turnaround was fast and the final site loads instantly. Our bounce rate dropped noticeably after launch."</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">SF</span>
+            <div>
+              <cite>Sara F.</cite>
+              <span class="role">Startup Founder</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Professional, detail-oriented, and genuinely invested in getting the design right. I'll be back for the next project."</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">MK</span>
+            <div>
+              <cite>Mohammed K.</cite>
+              <span class="role">Course Creator</span>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-tint" id="faq">
+    <div class="container container-narrow">
+      <p class="eyebrow reveal">Common Questions</p>
+      <h2 class="section-title reveal">Frequently asked questions</h2>
+
+      <div class="accordion reveal">
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              How long does a typical website take to build?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>Most landing pages take 3–5 days, while full business or portfolio sites typically take 1–3 weeks depending on scope and how quickly content and feedback are provided.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              What information do you need to get started?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>A short brief covering your goals, target audience, preferred style, and any existing branding (logo, colors, content) helps me put together an accurate quote and timeline.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              Do you offer revisions?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>Yes — every package includes a set number of revision rounds during the design phase so the site matches your vision before development begins.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              Will my website work on mobile devices?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>Every site is built mobile-first and tested across common breakpoints, so it looks and performs well on phones, tablets, and desktops alike.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              Do you provide support after the site is delivered?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>Yes, ongoing support is available for content updates, bug fixes, and small feature additions after launch — pricing depends on scope.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>
+            <button class="accordion-trigger" aria-expanded="false">
+              How much does a website cost?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-panel">
+            <p>Pricing depends on the type of site and features required. Share your project details through the contact form and I'll send a clear, itemized quote.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <p class="eyebrow reveal">Get In Touch</p>
+      <h2 class="section-title reveal">Let's build something together</h2>
+      <p class="section-desc reveal">Tell me about your project and I'll get back to you with next steps.</p>
+
+      <div class="contact-layout">
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 3XX XXXXXXX">
+            </div>
+            <div class="field">
+              <label for="budget">Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Select a range</option>
+                <option value="under-15k">Under PKR 15,000</option>
+                <option value="15k-40k">PKR 15,000 – 40,000</option>
+                <option value="40k-100k">PKR 40,000 – 100,000</option>
+                <option value="100k-plus">PKR 100,000+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Project Description</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your business, goals, and what kind of website you need..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-cards" id="contact-cards">
+          <a href="mailto:tabifazl8@gmail.com" class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>Email</h3>
+              <p>tabifazl8@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="https://wa.me/923713518505" target="_blank" rel="noopener" class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 12a8 8 0 1 1-3.5-6.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M20 4v5h-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0"/><path d="M9 11.5c.3 1.8 1.7 3.2 3.5 3.5M8 8.2c1.7-.6 3-.6 4.5 0M12 4a8 8 0 0 0-6.9 12L4 20l4-.9A8 8 0 1 0 12 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>+92 371 3518505</p>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/taiba-shabbir-9028753b6" target="_blank" rel="noopener" class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 10v6.5M7.5 7.5v.01M12 16.5V13c0-1.2.9-2 2-2s2 .8 2 2v3.5M12 12.7v3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h3>LinkedIn</h3>
+              <p>taiba-shabbir</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Tafzeel09" target="_blank" rel="noopener" class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>GitHub</h3>
+              <p>Tafzeel09</p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#top" class="logo">
+        <span class="logo-mark">TS</span>
+        <span class="logo-text">
+          <span class="logo-name">Taiba Shabbir</span>
+          <span class="logo-role">Turning Ideas into Modern Websites</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/in/taiba-shabbir-9028753b6" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 10v6.5M7.5 7.5v.01M12 16.5V13c0-1.2.9-2 2-2s2 .8 2 2v3.5M12 12.7v3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <a href="https://github.com/Tafzeel09" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://instagram.com/tafzeel424242" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://wa.me/923713518505" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 11.5c.3 1.8 1.7 3.2 3.5 3.5M8 8.2c1.7-.6 3-.6 4.5 0M12 4a8 8 0 0 0-6.9 12L4 20l4-.9A8 8 0 1 0 12 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Taiba Shabbir. All rights reserved.</p>
+    <p class="footer-made">Designed &amp; built with care.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4 9l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
